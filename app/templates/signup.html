@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block body %}
+<link rel="stylesheet" href="{% static 'css/signup.css' %}">
+<div class="container">
+    <img src="{% static 'image/signup.jpg' %}" alt="">
+    <form action="{% url 'signup' %}" method="post">
+        {% csrf_token %}
+        <h3>Sign Up</h3>
+        <label for="Username">UserName:</label>
+        <input type="text" name="uname" id="n" placeholder="Enter your name"><br>
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="e" placeholder="Enter your email"><br>
+        <label for="pass">Password:</label>
+        <input type="password" name="pass" id="p" placeholder="Enter your password"><br>
+        <label for="cpw">Confirm Password:</label>
+        <input type="password" name="cpw">
+        <br><button>Sign up</button><br>
+        <br><p style="text-align:center;">Already a user <a href="{% url 'login' %}">Sign in</a></p>
+
+   </form>
+</div>
+{% endblock %}

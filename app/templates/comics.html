@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block body %}
+<link rel="stylesheet" href="{% static 'css/comic.css' %}">
+<div class="container">
+{% for i in c %}
+<div class="comic">
+<img src="{{i.image.url}}" height="300px" width="200px">
+<h3>{{i.title}}</h3>
+<h3>{{i.release_date}}</h3>
+<a href="{% url 'detail' i.id %}"><button>View More</button></a>
+</div>
+{% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,142 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block body %}
+<link rel="stylesheet" href="{% static 'css/heroes.css' %}">
+
+<input type="radio" name="page" id="page1-radio" class="page-radio" checked>
+<input type="radio" name="page" id="page2-radio" class="page-radio">
+
+<div class="container">
+    <div class="page-content" id="page1">
+        <div class="ironman">
+            <img src="{% static 'image/ironman.jpg' %}">
+            <br><h3>Iron Man (Tony Stark)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/captain.jpg' %}" alt="">
+            <br><h3>Captain America (Steve Rogers)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/thor2.jpg' %}" alt="">
+            <br><h3>Thor (God of Thunder)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/hulk.jpg' %}">
+            <br><h3>Hulk (Bruce Banner)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/widow.jpg' %}" alt="">
+            <br><h3>Black Widow (Natasha Romanoff)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/eye.jpg' %}" alt="">
+            <br><h3>Hawkeye (Clint Barton)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/blackpanther.jpg' %}" alt="">
+            <br><h3>Black Panther (T'challa)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/loki.jpg' %}" alt="">
+            <br><h3>Loki (Odinson)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/sylvie.jpg' %}" alt="">
+            <br><h3>Sylvie (Lady Loki)</h3>
+        </div>
+      <div class="ironman">
+            <img src="{% static 'image/spider.jpg' %}" alt="">
+            <br><h3>Spiderman (Peter Parker)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/drstrange.jpg' %}" alt="">
+            <br><h3>Doctor Strange (Stephen Strange)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/witch.jpg' %}" alt="">
+            <br><h3>Scarlet Witch (Wanda Maximoff)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/vision1.jpg' %}" alt="">
+            <br><h3>Vision (or Jarvis)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/marvel.jpg' %}" alt="">
+            <br><h3>Captain Marvel (Carol Danvers)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/antman.jpg' %}" alt="">
+            <br><h3>Antman (Scott Lang)</h3>
+        </div>
+    </div>
+
+    <div class="page-content" id="page2">
+        <div class="ironman">
+            <img src="{% static 'image/falc.jpg' %}" alt="">
+            <br><h3>Falcon (Sam Wilson)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/buck.jpg' %}" alt="">
+            <br><h3>Winter Soldier (Bucky Barnes)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/war.jpg' %}" alt="">
+            <br><h3>War Machine (James Rhodes)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/gg1.jpg' %}" alt="">
+            <br><h3>Guardians of the Galaxy (Star-Lord, Gamora, Drax, Rocket, Groot, Nebula, Mantis, Yondu)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/mithor.jpg' %}" alt="">
+            <br><h3>Mighty Thor (Jane Foster)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/shang.jpg' %}" alt="">
+            <br><h3>Shang-Chi</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/val.jpg' %}" alt="">
+            <br><h3>Valkyrie (Brunnhilde)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/shuri.jpg' %}" alt="">
+            <br><h3>Shuri</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/dd.jpg' %}" alt="">
+            <br><h3>Daredevil (Matt Murdock)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/wolv.jpg' %}" alt="">
+            <br><h3>Wolverine (Logan)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/dead.jpg' %}" alt="">
+            <br><h3>Deadpool (Wade Wilson)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/ff.jpg' %}" alt="">
+            <br><h3>Fantastic Four (Mr. Fantastic, Invisible Woman, Human Torch, The Thing)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/thanos.jpg' %}" alt="">
+            <br><h3>Thanos</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/kang.jpg' %}" alt="">
+            <br><h3>Kang (The Conqueror)</h3>
+        </div>
+        <div class="ironman">
+            <img src="{% static 'image/dr.jpg' %}" alt="">
+            <br><h3>Doctor Doom</h3>
+        </div>
+    </div>
+</div>
+
+<div class="button-container">
+    <label for="page1-radio" class="primary">Previous</label>
+    <label for="page2-radio" class="secondary">Next</label>
+</div>
+
+{% endblock %}

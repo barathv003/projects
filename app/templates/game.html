@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block body %}
+<link rel="stylesheet" href="{% static 'css/game.css' %}">
+<div class="container">
+{% for i in g %}
+<div class="game">
+<img src="{{i.img.url}}">
+<h3>{{i.name}}  </h3>
+<h3>{{i.release}}  </h3>
+ <a href="{% url 'games' i.id %}"><button>View More</button></a>
+</div>
+{% endfor %}
+
+</div>
+
+{% endblock %}

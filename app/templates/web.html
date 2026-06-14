@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block body %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avengers</title>
+    <link rel="stylesheet" href="{% static 'css/web.css' %}">       
+</head>
+<body>
+    <div class="container">
+         <div class="hero">
+            <img src="{% static 'image/hero.jpg' %}">
+            <div class="hero-content">
+                <h1>Assemble Your Avengers Universe</h1>
+                <p class="tagline">Earth's Mightiest Heroes. Reimagined by Me</p>
+                <p class="description">Welcome to my personal Avengers collection. 
+                    Here you'll find my original comic art, fan-made games, character designs, 
+                    and stories inspired by Marvel's greatest heroes.</p>
+                   <a href="{% url 'heroes' %}"><button>Meet the Heroes</button><br></a> 
+               <br> <div class="hero-stats">
+                    <span> 15+ Comics</span>
+                    <span> 8 Games</span>
+                    <span> 25 Hero Designs</span>
+                </div>    
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
+{% endblock %}

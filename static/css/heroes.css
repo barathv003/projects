@@ -1,0 +1,110 @@
+.page-radio{
+    display: none;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 20px;
+    background:rgb(66, 17, 17);
+}
+
+.page-content{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 30px;
+    justify-content: center;
+    grid-column: 1 / -1;
+}
+
+#page1{
+    display: grid;
+}
+
+#page2{
+    display: none;
+}
+
+#page1-radio:checked ~ .container #page1{
+    display: grid;
+}
+
+#page1-radio:checked ~ .container #page2{
+    display: none;
+}
+
+#page2-radio:checked ~ .container #page1{
+    display: none;
+}
+
+#page2-radio:checked ~ .container #page2{
+    display: grid;
+}
+
+.button-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    background: rgb(66, 17, 17);
+}
+
+.primary{
+    border: 7px red;
+    border-style: inset;
+    padding: 10px 25px;
+    cursor: pointer;
+    font-size: 16px;
+    background: #e62429;
+    color: white;
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+}
+
+.secondary{
+    border: 7px red;
+    border-style: inset;
+    padding: 10px 25px;
+    cursor: pointer;
+    font-size: 16px;
+    background: #e62429;
+    color: white;
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+}
+
+.primary:hover, .secondary:hover{
+    transform: scale(1.05);
+}
+
+.ironman{
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    width: 200px;
+    transition: all 0.3s ease;
+}
+
+.ironman img{
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #e62429;
+}
+
+.ironman h3{
+    color: #d9714e;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+.ironman:hover{
+    transform: translateY(-10px);
+    background: rgba(255,255,255,0.2);
+}

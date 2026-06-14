@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block body %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/comic_success.css' %}">
+</head>
+<body>
+    <div class="container">
+        <div class="success">
+            <div class="success-icon">
+                <img src="{% static 'image/success.jpg' %}">
+            </div>
+            <h1>PURCHASE SUCCESSFUL!</h1>
+            <h2>Thank You for Your Purchase!</h2>
+            <p>You have successfully bought <strong>{{ detail.title }}</strong></p>
+            <a href="{% url 'comic' %}"><button>Back to Buy</button></a>
+        </div>
+    </div>
+</body>
+</html>
+{% endblock %}

@@ -1,0 +1,79 @@
+.container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+
+.comic{
+    background: linear-gradient(135deg, rgba(226,54,54,0.85) 0px, rgba(32,32,32,0.9) 100px);
+    width: 300px;
+    margin: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    font-family: cursive;
+    box-shadow: 0px 0px 20px rgb(240,176,0);
+    background-blend-mode: darken;
+    border: 5px rgb(240,176,0);
+    border-style: calc();
+    color: white;
+    text-shadow: 1px 1px 2px black;
+}
+
+.comic button{ 
+    background-color: rgb(226,54,54);
+    border: 8px rgb(240,176,0);
+    border-style: inset;
+    padding: 10px;
+    width: 150px;
+    font-size: 16px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    font-weight: bold;
+}
+
+.comic img{
+    width: 299px;
+    border-radius: 20px;
+}
+
+.comic:hover {
+    transform: scale(1.02);
+    box-shadow: 0px 0px 30px rgb(226,54,54);
+    transition: all 0.3s ease;
+    border-color: rgb(226,54,54);
+}
+
+.comic button:hover {
+    background-color: rgb(200,40,8);
+    border-color: rgb(255,215,0);
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+    box-shadow: 0px 0px 10px rgb(240,176,0);
+}
+
+.comic img:hover {
+    opacity: 0.95;
+    transform: scale(1.01);
+    transition: all 0.3s ease;
+    border-color: rgb(226,54,54);
+}
+
+body {
+    background: linear-gradient(135deg, #e23636 0px, #151515 100px, #202020 200px);
+    min-height: 100vh;
+    margin: 0px;
+    padding: 20px;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    background-image: radial-gradient(circle, rgba(255,215,0,0.06) 1px, transparent 1px);
+    background-size: 20px 20px;
+    pointer-events: none;
+    z-index: -1;
+}

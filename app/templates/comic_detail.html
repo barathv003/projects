@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block body %}
+<link rel="stylesheet" href="{% static 'css/comic_detail.css' %}">
+<div class="container">
+<div class="image">
+<img src="{{detail.image.url}}" alt="">
+</div>
+<div class="content">
+<h3>Title: {{detail.title}}</h3>
+<h3>Writer: {{detail.writer}}</h3>
+<h3>Cover Artist: {{detail.cover_artist}}</h3>
+<h3>Penciler: {{detail.penciler}}</h3>
+<h3>Release Date: {{detail.release_date}}</h3>
+ <a href="{% url 'comic_success' detail.id %}"><button>Buy Now</button></a>
+</div>
+</div>
+{% endblock %}

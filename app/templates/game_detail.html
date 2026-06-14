@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block body %}
+<link rel="stylesheet" href="{% static 'css/game_detail.css' %}">
+<div class="container">
+ <div class="image">
+<img src="{{game.img.url}}" alt="">
+</div>
+<div class="content">
+<h1>Overview</h1>
+<h3>Game Name: {{game.name}}  </h3>
+<h3>Developer: {{game.developer}}  </h3>
+<h3>Publisher: {{game.publisher}}  </h3>
+<h3>ESRB Rating: {{game.rating}}  </h3>
+<h3>Available On: {{game.available}}  </h3>
+<h3>Release Date: {{game.release}}  </h3>
+<a href="{% url 'success' game.id %}"><button>Buy Now</button></a>
+</div>   
+</div>
+
+<div class="video-section">
+<h1>Featured Video</h1>
+<div class="video-wrapper">
+<iframe width="560" height="315" src="{{game.url}}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+</div>
+
+<div class="images">
+<br><h1>Gallery</h1>
+<img src="{% static 'image/w.jpg.png' %}">
+<img src="{% static 'image/w4.jpg.png' %}">
+<img src="{% static 'image/cosmic.png' %}">
+<img src="{% static 'image/g1.png' %}">
+<img src="{% static 'image/g2.png' %}">
+<img src="{% static 'image/g3.png' %}">
+
+
+</div>
+{% endblock %}
